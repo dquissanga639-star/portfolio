@@ -6,7 +6,7 @@ export const profile = {
   initials: 'DQ',
   role: 'Full-Stack Developer',
   available: true,
-  location: 'Angola',
+  location: 'Luanda, Angola',
   email: 'dquissanga639@gmail.com',
   tagline:
     'Do shader ao servidor: construo produtos digitais rápidos, imersivos e feitos para durar. Na Escola 42, concluí todos os projetos da órbita 1 à órbita 5 — engenharia de produto, tempo real e performance obsessiva.',
@@ -18,8 +18,8 @@ export const profile = {
 }
 
 export const stats = [
-  { value: '05+', label: 'anos de código' },
-  { value: '40+', label: 'projetos entregues' },
+  { value: '05', label: 'órbitas concluídas' },
+  { value: '15+', label: 'projetos na 42' },
   { value: '∞', label: 'café consumido' },
 ]
 
@@ -71,38 +71,38 @@ export const tools = [
 export const projects = [
   {
     id: '01',
-    title: 'ORBITAL',
-    subtitle: 'Analytics em tempo real',
+    title: 'LIBFT',
+    subtitle: 'Biblioteca padrão em C',
     description:
-      'Plataforma SaaS que processa milhões de eventos por dia com dashboards colaborativos e streaming via WebSocket. Arquitetura orientada a eventos com latência abaixo de 80ms.',
-    tags: ['React', 'Node.js', 'WebSocket', 'PostgreSQL'],
-    meta: 'SAAS // DATA',
+      'Reimplementação da libc do zero: strings, memória, listas encadeadas e manipulação de arquivos. A base de todos os projetos seguintes da Escola 42, com Makefile e testes próprios.',
+    tags: ['C', 'Makefile', 'Memória', 'Algoritmos'],
+    meta: '42 // C',
     accent: '#5b8cff',
     accent2: '#b98cff',
-    link: 'https://github.com/seu-usuario/orbital',
+    link: 'https://github.com/dquissanga639-star',
   },
   {
     id: '02',
-    title: 'NEONMART',
-    subtitle: 'Headless commerce',
+    title: 'MINISHELL',
+    subtitle: 'Shell Unix em C',
     description:
-      'E-commerce headless com checkout otimizado, vitrine 3D e CMS customizado. +38% de conversão no primeiro trimestre após o redesign.',
-    tags: ['Next.js', 'Stripe', 'Three.js', 'Sanity'],
-    meta: 'RETAIL // 3D',
+      'Shell própria com parsing de aspas, pipes, redirecionamentos, variáveis de ambiente, built-ins e tratamento de sinais. Processos, file descriptors e fork/exec na prática.',
+    tags: ['C', 'POSIX', 'Processos', 'Shell'],
+    meta: '42 // UNIX',
     accent: '#ff5fa2',
     accent2: '#b98cff',
-    link: 'https://github.com/seu-usuario/neonmart',
+    link: 'https://github.com/dquissanga639-star',
   },
   {
     id: '03',
-    title: 'SYNTH.AI',
-    subtitle: 'Geração musical com IA',
+    title: 'FT_TRANSCENDENCE',
+    subtitle: 'Plataforma web full-stack',
     description:
-      'Interface generativa que transforma prompts em faixas e visualiza o áudio em tempo real com shaders customizados e análise FFT no navegador.',
-    tags: ['TypeScript', 'Python', 'FastAPI', 'WebGL'],
-    meta: 'AI // AUDIO',
+      'Aplicação completa com autenticação, chat em tempo real, jogos e torneios. Projeto final da órbita 5, unindo front-end, API, banco de dados e containers.',
+    tags: ['React', 'Node.js', 'PostgreSQL', 'WebSocket'],
+    meta: '42 // FULL-STACK',
     accent: '#c7a2ff',
     accent2: '#ff5fa2',
-    link: 'https://github.com/seu-usuario/synth-ai',
+    link: 'https://github.com/dquissanga639-star',
   },
 ]

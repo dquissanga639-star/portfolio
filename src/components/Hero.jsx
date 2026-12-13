@@ -38,8 +38,8 @@ export default function Hero() {
         <span>WEBGL2 // ACTIVE</span>
       </div>
       <div className="hero__hud hero__hud--right" aria-hidden="true">
-        <span>REMOTE // ONLINE</span>
-        <span>FULL-STACK</span>
+        <span>LAT -8.83</span>
+        <span>LON 13.23</span>
       </div>
 
       <div className="container hero__inner">
@@ -52,7 +52,10 @@ export default function Hero() {
           </span>
         </p>
 
-        <h1 className="hero__title" aria-label={profile.name}>
+        <h1
+          className={`hero__title ${profile.name.length > 12 ? 'hero__title--long' : ''}`}
+          aria-label={profile.name}
+        >
           <span className="glitch" data-text={profile.name} aria-hidden="true">
             {profile.name}
           </span>

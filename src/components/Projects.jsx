@@ -72,7 +72,7 @@ function ProjectCard({ project, index }) {
           target="_blank"
           rel="noreferrer"
         >
-          Ver case <span aria-hidden="true">↗</span>
+          Ver no GitHub <span aria-hidden="true">↗</span>
         </a>
       </div>
     </article>
@@ -94,8 +94,8 @@ export default function Projects() {
         />
 
         <p className="projects__intro reveal">
-          Uma seleção de produtos onde design, engenharia e performance trabalham juntos.
-          Projetos reais, resultados reais.
+          Seleção de projetos da Escola 42, da órbita 1 à órbita 5 — de C e Unix
+          a aplicações web full-stack.
         </p>
 
         <div className="projects__grid">
@@ -107,7 +107,7 @@ export default function Projects() {
         <div className="projects__more reveal">
           <a
             className="text-link"
-            href="https://github.com/seu-usuario"
+            href="https://github.com/dquissanga639-star"
             target="_blank"
             rel="noreferrer"
           >
