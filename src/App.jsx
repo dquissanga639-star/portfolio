@@ -18,6 +18,11 @@ export default function App() {
       </a>
 
       <div className="fx-grid" aria-hidden="true" />
+      <div className="fx-aurora" aria-hidden="true">
+        <span className="fx-aurora__blob fx-aurora__blob--rose" />
+        <span className="fx-aurora__blob fx-aurora__blob--lilac" />
+        <span className="fx-aurora__blob fx-aurora__blob--blue" />
+      </div>
       <div className="fx-noise" aria-hidden="true" />
       <div className="fx-scanlines" aria-hidden="true" />
 

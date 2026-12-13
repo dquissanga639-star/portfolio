@@ -3,8 +3,8 @@ import { profile } from '../data/profile'
 
 const terminalLines = [
   { prompt: '~/portfolio', command: 'whoami', output: 'domingas-quissanga — full-stack developer' },
-  { prompt: '~/portfolio', command: 'stack --now', output: 'react · node · typescript · postgres' },
-  { prompt: '~/portfolio', command: 'ls interesses/', output: 'webgl/ arquitetura/ design-systems/ opensource/' },
+  { prompt: '~/portfolio', command: 'stack --now', output: 'c · unix · react · node · postgres · docker' },
+  { prompt: '~/portfolio', command: 'ls interesses/', output: 'sistemas/ webgl/ arquitetura/ design-systems/' },
   { prompt: '~/portfolio', command: 'cat escola42', output: 'órbita 01 → órbita 05 concluídas' },
   { prompt: '~/portfolio', command: 'status', output: 'disponível para novos projetos', ok: true },
 ]
@@ -51,7 +51,7 @@ export default function About() {
               </li>
               <li>
                 <span>foco</span>
-                <strong>Produto + WebGL</strong>
+                <strong>Sistemas + Web</strong>
               </li>
               <li>
                 <span>status</span>
@@ -66,40 +66,65 @@ export default function About() {
             </a>
           </div>
 
-          <div className="terminal reveal" style={{ '--d': 2 }}>
-            <div className="terminal__bar">
-              <span className="terminal__dots" aria-hidden="true">
-                <i />
-                <i />
-                <i />
-              </span>
-              <span className="terminal__path">~/portfolio — zsh</span>
-              <span className="terminal__tag">UTF-8</span>
+          <figure className="portrait reveal" style={{ '--d': 2 }}>
+            <span className="portrait__orbit" aria-hidden="true" />
+            <div className="portrait__frame">
+              <div className="portrait__inner">
+                <img
+                  src="/domingas.jpg"
+                  alt="Retrato de Domingas Quissanga"
+                  fetchPriority="high"
+                />
+                <span className="portrait__scrim" aria-hidden="true" />
+                <span className="portrait__scan" aria-hidden="true" />
+                <figcaption className="portrait__caption">
+                  <span className="portrait__badge">
+                    <span className="status-dot" /> disponível para projetos
+                  </span>
+                  <span className="portrait__tag">// retrato</span>
+                  <strong>{profile.name}</strong>
+                  <small>
+                    {profile.role} · {profile.location}
+                  </small>
+                </figcaption>
+              </div>
             </div>
+          </figure>
+        </div>
 
-            <div className="terminal__body">
-              {terminalLines.map((line, index) => (
-                <div className="terminal__line" key={line.command} style={{ '--i': index }}>
-                  <p className="terminal__cmd">
-                    <span className="terminal__prompt">{line.prompt}</span>
-                    <span className="terminal__symbol">$</span>
-                    <span>{line.command}</span>
-                  </p>
-                  <p className={`terminal__out ${line.ok ? 'is-ok' : ''}`}>
-                    {line.ok && <span className="status-dot" />}
-                    {line.output}
-                  </p>
-                </div>
-              ))}
-              <p className="terminal__cursor-line">
-                <span className="terminal__prompt">~/portfolio</span>
-                <span className="terminal__symbol">$</span>
-                <span className="terminal__cursor" aria-hidden="true" />
-              </p>
-            </div>
-
-            <div className="terminal__corner" aria-hidden="true" />
+        <div className="terminal terminal--wide reveal" style={{ '--d': 3 }}>
+          <div className="terminal__bar">
+            <span className="terminal__dots" aria-hidden="true">
+              <i />
+              <i />
+              <i />
+            </span>
+            <span className="terminal__path">~/portfolio — zsh</span>
+            <span className="terminal__tag">UTF-8</span>
           </div>
+
+          <div className="terminal__body">
+            {terminalLines.map((line, index) => (
+              <div className="terminal__line" key={line.command} style={{ '--i': index }}>
+                <p className="terminal__cmd">
+                  <span className="terminal__prompt">{line.prompt}</span>
+                  <span className="terminal__symbol">$</span>
+                  <span>{line.command}</span>
+                </p>
+                <p className={`terminal__out ${line.ok ? 'is-ok' : ''}`}>
+                  {line.ok && <span className="status-dot" />}
+                  {line.output}
+                </p>
+              </div>
+            ))}
+            <p className="terminal__cursor-line">
+              <span className="terminal__prompt">~/portfolio</span>
+              <span className="terminal__symbol">$</span>
+              <span className="terminal__cursor" aria-hidden="true" />
+            </p>
+          </div>
+
+          <div className="terminal__corner" aria-hidden="true" />
         </div>
       </div>
     </section>

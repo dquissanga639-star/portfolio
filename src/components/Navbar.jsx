@@ -54,7 +54,9 @@ export default function Navbar() {
   return (
     <header className={`nav ${scrolled ? 'is-scrolled' : ''}`}>
       <a className="nav__logo" href="#top" aria-label="Voltar ao início">
-        <span className="logo-mark" aria-hidden="true">{profile.initials}</span>
+        <span className="logo-mark logo-mark--photo" aria-hidden="true">
+          <img src="/domingas.jpg" alt="" />
+        </span>
         <span className="logo-text">
           {profile.name}
           <small>// full-stack</small>

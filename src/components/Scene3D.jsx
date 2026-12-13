@@ -152,9 +152,9 @@ function Crystal({ reduced }) {
     () => ({
       uTime: { value: 0 },
       uHover: { value: 0 },
-      uColorA: { value: new THREE.Color('#5b8cff') },
-      uColorB: { value: new THREE.Color('#ff5fa2') },
-      uColorC: { value: new THREE.Color('#b98cff') },
+      uColorA: { value: new THREE.Color('#8fb8ff') },
+      uColorB: { value: new THREE.Color('#ff8fb8') },
+      uColorC: { value: new THREE.Color('#c9a7ff') },
     }),
     [],
   )
@@ -195,9 +195,9 @@ function Glow() {
     canvas.height = size
     const ctx = canvas.getContext('2d')
     const gradient = ctx.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2)
-    gradient.addColorStop(0, 'rgba(255, 95, 162, 0.5)')
-    gradient.addColorStop(0.28, 'rgba(185, 140, 255, 0.24)')
-    gradient.addColorStop(0.6, 'rgba(91, 140, 255, 0.12)')
+    gradient.addColorStop(0, 'rgba(255, 143, 184, 0.5)')
+    gradient.addColorStop(0.28, 'rgba(201, 167, 255, 0.24)')
+    gradient.addColorStop(0.6, 'rgba(143, 184, 255, 0.12)')
     gradient.addColorStop(1, 'rgba(0, 0, 0, 0)')
     ctx.fillStyle = gradient
     ctx.fillRect(0, 0, size, size)
@@ -230,7 +230,7 @@ function Shell({ reduced }) {
     <mesh ref={ref} scale={1.45}>
       <icosahedronGeometry args={[1.3, 1]} />
       <meshBasicMaterial
-        color="#a98cff"
+        color="#c9a7ff"
         wireframe
         transparent
         opacity={0.13}
@@ -262,7 +262,7 @@ function Rings({ reduced }) {
         <mesh>
           <torusGeometry args={[2.05, 0.006, 6, 220]} />
           <meshBasicMaterial
-            color="#5b8cff"
+            color="#8fb8ff"
             transparent
             opacity={0.5}
             blending={THREE.AdditiveBlending}
@@ -274,7 +274,7 @@ function Rings({ reduced }) {
         <mesh>
           <torusGeometry args={[2.22, 0.004, 6, 200]} />
           <meshBasicMaterial
-            color="#ff5fa2"
+            color="#ff8fb8"
             transparent
             opacity={0.4}
             blending={THREE.AdditiveBlending}
@@ -326,7 +326,7 @@ function Particles({ count = 1500, reduced }) {
       </bufferGeometry>
       <pointsMaterial
         size={0.024}
-        color="#d6c6ff"
+        color="#ffe0ef"
         transparent
         opacity={0.75}
         sizeAttenuation

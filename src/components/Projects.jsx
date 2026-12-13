@@ -1,8 +1,10 @@
-import { useRef } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import SectionHeader from './SectionHeader'
 import { projects } from '../data/profile'
 
-function ProjectCard({ project, index }) {
+const orbits = ['01', '02', '03', '04', '05']
+
+function ProjectCard({ project, index, wide }) {
   const cardRef = useRef(null)
 
   const onPointerMove = (event) => {
@@ -29,29 +31,40 @@ function ProjectCard({ project, index }) {
   return (
     <article
       ref={cardRef}
-      className={`project reveal ${index === 0 ? 'project--wide' : ''}`}
+      className={`project reveal ${wide ? 'project--wide' : ''}`}
       style={{
         '--accent': project.accent,
         '--accent-2': project.accent2,
         '--d': index,
+        '--i': index,
       }}
       onPointerMove={onPointerMove}
       onPointerLeave={onPointerLeave}
     >
-      <div className="project__visual" aria-hidden="true">
-        <div className="project__grid" />
-        <span className="project__num">{project.id}</span>
-        <span className="project__orb" />
-        <span className="project__scan" />
+      <div className="project__visual">
+        <img
+          className="project__img"
+          src={project.image}
+          alt={`Capa do projeto ${project.title}`}
+          loading="lazy"
+          decoding="async"
+        />
+        <span className="project__veil" aria-hidden="true" />
+        <div className="project__grid" aria-hidden="true" />
+        <span className="project__num" aria-hidden="true">
+          {project.id}
+        </span>
+        <span className="project__orbit">órbita {project.orbit}</span>
         <span className="project__meta">{project.meta}</span>
+        <span className="project__scan" aria-hidden="true" />
 
-        <div className="project__win">
+        <div className="project__win" aria-hidden="true">
           <span className="project__win-dots">
             <i />
             <i />
             <i />
           </span>
-          <span className="project__win-url">{project.title.toLowerCase()}.dev</span>
+          <span className="project__win-url">{project.title.toLowerCase()}.42</span>
         </div>
       </div>
 
@@ -66,12 +79,7 @@ function ProjectCard({ project, index }) {
           ))}
         </ul>
 
-        <a
-          className="project__link"
-          href={project.link}
-          target="_blank"
-          rel="noreferrer"
-        >
+        <a className="project__link" href={project.link} target="_blank" rel="noreferrer">
           Ver no GitHub <span aria-hidden="true">↗</span>
         </a>
       </div>
@@ -80,6 +88,28 @@ function ProjectCard({ project, index }) {
 }
 
 export default function Projects() {
+  const [filter, setFilter] = useState('all')
+
+  const filters = useMemo(
+    () => [
+      { id: 'all', label: 'Todas', count: projects.length },
+      ...orbits.map((orbit) => ({
+        id: orbit,
+        label: `Órbita ${orbit}`,
+        count: projects.filter((project) => project.orbit === orbit).length,
+      })),
+    ],
+    [],
+  )
+
+  const visible = useMemo(
+    () =>
+      filter === 'all'
+        ? projects
+        : projects.filter((project) => project.orbit === filter),
+    [filter],
+  )
+
   return (
     <section id="projetos" className="section projects">
       <div className="container">
@@ -88,19 +118,39 @@ export default function Projects() {
           label="Projetos"
           title={
             <>
-              Trabalho <span className="text-gradient">selecionado</span>
+              Todo o <span className="text-gradient">percurso</span>
             </>
           }
         />
 
         <p className="projects__intro reveal">
-          Seleção de projetos da Escola 42, da órbita 1 à órbita 5 — de C e Unix
-          a aplicações web full-stack.
+          14 projetos da Escola 42, da órbita 1 à órbita 5 — de C e Unix a
+          aplicações web full-stack. Filtra por órbita para explorar.
         </p>
 
-        <div className="projects__grid">
-          {projects.map((project, index) => (
-            <ProjectCard key={project.id} project={project} index={index} />
+        <div className="projects__filters reveal" role="group" aria-label="Filtrar projetos por órbita">
+          {filters.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className={`projects__filter ${filter === item.id ? 'is-active' : ''}`}
+              aria-pressed={filter === item.id}
+              onClick={() => setFilter(item.id)}
+            >
+              <span>{item.label}</span>
+              <em>{item.count}</em>
+            </button>
+          ))}
+        </div>
+
+        <div className="projects__grid" key={filter}>
+          {visible.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              index={index}
+              wide={filter === 'all' && index === 0}
+            />
           ))}
         </div>
 

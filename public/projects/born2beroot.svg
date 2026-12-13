@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140a20"/>
+      <stop offset="0.55" stop-color="#0c0615"/>
+      <stop offset="1" stop-color="#07030d"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#c9a7ff" stop-opacity="0.62"/>
+      <stop offset="0.42" stop-color="#8fb8ff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8fb8ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9a7ff"/>
+      <stop offset="1" stop-color="#8fb8ff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#8fb8ff" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#c9a7ff" fill-opacity="0.35"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="tight" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)" opacity="0.6"/>
+  <rect width="1600" height="900" fill="url(#grid)" opacity="0.7"/>
+  <ellipse cx="800" cy="450" rx="680" ry="480" fill="url(#halo)"/>
+  <circle cx="800" cy="450" r="330" fill="none" stroke="#c9a7ff" stroke-opacity="0.16" stroke-width="1.4"/>
+  <circle cx="800" cy="450" r="404" fill="none" stroke="#8fb8ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 14"/>
+
+  <g filter="url(#blur)" opacity="0.6">
+    <circle cx="1220" cy="210" r="150" fill="#c9a7ff" fill-opacity="0.34"/>
+    <circle cx="360" cy="720" r="170" fill="#8fb8ff" fill-opacity="0.3"/>
+  </g>
+
+  <g id="motif-born2beroot">
+    <g transform="translate(800 450)">
+      <g filter="url(#blur)" opacity="0.5"><ellipse cx="0" cy="0" rx="300" ry="220" fill="url(#accent)"/></g>
+      <path d="M0 -300c86 48 130 84 130 166 0 88-58 150-130 184-72-34-130-96-130-184 0-82 44-118 130-166Z" fill="url(#glass)" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="3"/>
+      <g transform="translate(0 6)">
+        
+        <g transform="translate(0 -86)">
+          <rect x="-150" y="-32" width="300" height="64" rx="10" fill="#1a0f29" stroke="url(#accent)" stroke-opacity="0.6" stroke-width="2"/>
+          <circle cx="-112" cy="0" r="7" fill="url(#accent)" filter="url(#soft)"/>
+          <circle cx="-88" cy="0" r="4" fill="#fff4fa" opacity="0.7"/>
+          <rect x="-48" y="-8" width="160" height="5" rx="2.5" fill="url(#accent)" opacity="0.4"/>
+          <rect x="-48" y="6" width="110" height="5" rx="2.5" fill="url(#accent)" opacity="0.25"/>
+        </g>
+        <g transform="translate(0 0)">
+          <rect x="-150" y="-32" width="300" height="64" rx="10" fill="#1a0f29" stroke="url(#accent)" stroke-opacity="0.6" stroke-width="2"/>
+          <circle cx="-112" cy="0" r="7" fill="url(#accent)" filter="url(#soft)"/>
+          <circle cx="-88" cy="0" r="4" fill="#fff4fa" opacity="0.7"/>
+          <rect x="-48" y="-8" width="160" height="5" rx="2.5" fill="url(#accent)" opacity="0.4"/>
+          <rect x="-48" y="6" width="110" height="5" rx="2.5" fill="url(#accent)" opacity="0.25"/>
+        </g>
+        <g transform="translate(0 86)">
+          <rect x="-150" y="-32" width="300" height="64" rx="10" fill="#1a0f29" stroke="url(#accent)" stroke-opacity="0.6" stroke-width="2"/>
+          <circle cx="-112" cy="0" r="7" fill="url(#accent)" filter="url(#soft)"/>
+          <circle cx="-88" cy="0" r="4" fill="#fff4fa" opacity="0.7"/>
+          <rect x="-48" y="-8" width="160" height="5" rx="2.5" fill="url(#accent)" opacity="0.4"/>
+          <rect x="-48" y="6" width="110" height="5" rx="2.5" fill="url(#accent)" opacity="0.25"/>
+        </g>
+      </g>
+      <g transform="translate(250 190)" stroke="url(#accent)" stroke-width="8" fill="none" stroke-linecap="round">
+        <circle cx="0" cy="-30" r="26"/><path d="M0 -4v86"/><path d="M0 50h30"/><path d="M0 72h20"/>
+      </g>
+    </g></g>
+
+  <g opacity="0.55" fill="#fff4fa">
+    <circle cx="250" cy="190" r="2.4"/>
+    <circle cx="1330" cy="640" r="2.8"/>
+    <circle cx="1180" cy="130" r="1.8"/>
+    <circle cx="430" cy="760" r="2"/>
+    <circle cx="1440" cy="330" r="1.6"/>
+    <circle cx="160" cy="500" r="1.6"/>
+  </g>
+  <rect x="26" y="26" width="1548" height="848" fill="none" stroke="#8fb8ff" stroke-opacity="0.16" rx="22"/>
+  <rect width="1600" height="900" fill="none" stroke="#07030d" stroke-opacity="0.5" stroke-width="80"/>
+</svg>
