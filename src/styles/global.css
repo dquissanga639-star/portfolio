@@ -390,6 +390,7 @@ canvas {
   letter-spacing: 0.2em;
   line-height: 1.2;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .logo-text small {
@@ -716,6 +717,7 @@ canvas {
   font-size: 0.66rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(6, 4, 16, 0.95), 0 0 22px rgba(6, 4, 16, 0.8);
 }
 
 .hero__loc {
@@ -2197,6 +2199,33 @@ canvas {
 
   .footer__mid {
     display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .logo-text {
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+  }
+
+  .logo-text small {
+    display: none;
+  }
+
+  .logo-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 0.62rem;
+  }
+
+  .hero__actions {
+    gap: 0.6rem;
+  }
+
+  .hero__actions .btn {
+    padding: 0.8rem 1rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
   }
 }
 
