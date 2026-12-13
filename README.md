@@ -2,6 +2,9 @@
 
 Portfólio full-stack com estética cyberpunk/futurista: esfera de cristal animada com shader GLSL customizado, campo de partículas, anéis orbitais, bloom e interface estilo HUD.
 
+**Demo ao vivo:** https://domingas-quissanga.vercel.app
+**Repositório:** https://github.com/dquissanga639-star/portfolio
+
 ## Stack
 
 - **React 19** + **Vite 8**
@@ -83,6 +86,8 @@ src/
 ```
 
 ## Deploy
+
+O projeto está publicado na **Vercel** em https://domingas-quissanga.vercel.app, com deploy automático a cada push na branch `main`.
 
 O build é estático. Opções:
 
