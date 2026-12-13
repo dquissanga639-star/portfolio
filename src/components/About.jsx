@@ -67,28 +67,34 @@ export default function About() {
           </div>
 
           <figure className="portrait reveal" style={{ '--d': 2 }}>
-            <span className="portrait__orbit" aria-hidden="true" />
-            <div className="portrait__frame">
-              <div className="portrait__inner">
-                <img
-                  src="/domingas.jpg"
-                  alt="Retrato de Domingas Quissanga"
-                  fetchPriority="high"
-                />
-                <span className="portrait__scrim" aria-hidden="true" />
-                <span className="portrait__scan" aria-hidden="true" />
-                <figcaption className="portrait__caption">
-                  <span className="portrait__badge">
-                    <span className="status-dot" /> disponível para projetos
-                  </span>
-                  <span className="portrait__tag">// retrato</span>
-                  <strong>{profile.name}</strong>
-                  <small>
-                    {profile.role} · {profile.location}
-                  </small>
-                </figcaption>
-              </div>
+            <span className="portrait__aura" aria-hidden="true" />
+            <div className="portrait__stage">
+              <span className="portrait__ring portrait__ring--a" aria-hidden="true" />
+              <span className="portrait__ring portrait__ring--b" aria-hidden="true" />
+              <span className="portrait__floor" aria-hidden="true" />
+              <img
+                className="portrait__cutout"
+                src="/domingas-cutout.webp"
+                alt="Retrato de Domingas Quissanga"
+                fetchPriority="high"
+                onError={(event) => {
+                  const img = event.currentTarget
+                  img.closest('.portrait')?.classList.add('is-fallback')
+                  img.src = '/domingas.jpg'
+                }}
+              />
+              <span className="portrait__scan" aria-hidden="true" />
+              <span className="portrait__badge">
+                <span className="status-dot" /> disponível para projetos
+              </span>
             </div>
+            <figcaption className="portrait__caption">
+              <span className="portrait__tag">// retrato</span>
+              <strong>{profile.name}</strong>
+              <small>
+                {profile.role} · {profile.location}
+              </small>
+            </figcaption>
           </figure>
         </div>
 
